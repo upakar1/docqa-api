@@ -1,0 +1,8 @@
+fastapi
+motor
+pydantic
+uvicorn
+httpx
+python-dotenv
+pillow
+pytesseract
